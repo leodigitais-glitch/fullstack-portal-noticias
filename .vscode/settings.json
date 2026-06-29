@@ -9,6 +9,10 @@
   "editor.minimap.enabled": false,
   "editor.formatOnSave": true,
   "editor.formatOnPaste": true,
+  //minhas cfgs pessoais...
+  "editor.suggest.showSnippets": false,
+  "editor.suggest.showWords": true,
+  "editor.suggest.showTags": false,
   // "files.autoSave": "afterDelay",
 
   // explorer
